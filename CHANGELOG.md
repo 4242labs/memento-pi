@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/4242labs/memento-pi/compare/pi-memento-v0.1.1...pi-memento-v0.2.0) (2026-11-30)
+
+
+### Features
+
+* **144-01 T3:** extend mergify-config ([#51](https://github.com/4242labs/memento-pi/issues/51)) ([b70a21d](https://github.com/4242labs/memento-pi/commit/b70a21d034744c5a6a5807d9d218985e201870a3))
+
 ## 0.1.1 (2026-08-14)
 
 Nothing in the wrapper changed. npm snapshots the README at publish time, and the 0.1.0 page
